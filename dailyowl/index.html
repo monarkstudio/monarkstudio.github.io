@@ -3,25 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Daily Owl: a quiet space for your mind</title>
-<meta name="description" content="Daily Owl: journal, habits, tasks and mood in one calm, private Android app.">
-<style>
-  :root { --ink:#1b1930; --muted:#5c5878; --accent:#6d28d9; --bg:#f4f0ff; }
-  @media (prefers-color-scheme: dark) { :root { --ink:#f1efff; --muted:#b9b4d6; --accent:#c4b5fd; --bg:#14122a; } }
-  body { margin:0; min-height:100vh; display:grid; place-items:center; background:radial-gradient(circle at 20% 15%, #d9ccff55, transparent 55%), radial-gradient(circle at 85% 80%, #b9e6ff55, transparent 55%), var(--bg); color:var(--ink); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; text-align:center; }
-  main { padding:40px 22px; max-width:560px; }
-  img { width:140px; height:140px; border-radius:32px; box-shadow:0 18px 50px #5b21b633; }
-  h1 { font:600 2.6rem/1.15 Georgia,"Times New Roman",serif; margin:26px 0 6px; }
-  p { color:var(--muted); margin:0 0 26px; }
-  nav a { color:var(--accent); margin:0 12px; text-decoration:none; font-weight:600; }
-</style>
+<title>Daily Owl · A quiet space for your mind</title>
+<meta name="description" content="Daily Owl: journal, habits, tasks and mood in one calm, private Android app. By Monark Studio.">
+<meta name="theme-color" content="#07070d">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/mark.svg" alt="" width="26" height="26"><span>Monark Studio</span></a>
+    <nav><a href="./" aria-current="page">Daily Owl</a><a href="privacy.html" class="wide">Privacy</a><a href="mailto:support.dailyowl@gmail.com">Contact</a></nav>
+  </div>
+</header>
+
 <main>
-  <img src="icon.png" alt="Daily Owl">
-  <h1>Daily Owl</h1>
-  <p>A quiet space for your mind, habits and daily reflections. Journal, habits, tasks and mood in one calm, private app.</p>
-  <nav><a href="privacy.html">Privacy Policy</a><a href="delete-account.html">Delete your account</a><a href="mailto:support.dailyowl@gmail.com">Contact</a></nav>
+  <section class="hero wrap app-hero">
+    <img class="app-icon" src="icon.png" alt="Daily Owl" width="112" height="112">
+    <h1 class="display">Daily <em>Owl</em></h1>
+    <p class="lead">A quiet space for your mind. Journal, habits, tasks and mood in one calm, private app.</p>
+    <div class="actions">
+      <span class="btn primary">Coming soon to Google Play</span>
+      <a class="btn" href="privacy.html">Privacy</a>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <p class="label">Everything in one place</p>
+    <div class="grid grid-2">
+      <div class="panel feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h10a2 2 0 0 1 2 2v16l-4-2-4 2-4-2V5a2 2 0 0 1 2-2z" transform="translate(0 0)"/><path d="M9 8h6M9 12h4"/></svg></div>
+        <h3>Journal</h3>
+        <p>Write freely, add photos and voice notes, and look back on any day.</p>
+      </div>
+      <div class="panel feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg></div>
+        <h3>Habits</h3>
+        <p>Build streaks gently, with rest days built in and a calendar that reaches back years.</p>
+      </div>
+      <div class="panel feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M16 17l2 2 3-4"/></svg></div>
+        <h3>Tasks</h3>
+        <p>Type "tomorrow 6pm" and it's scheduled. Repeating tasks and reminders that arrive on time.</p>
+      </div>
+      <div class="panel feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></div>
+        <h3>Mood</h3>
+        <p>Note how you feel in a tap and see the patterns over weeks and months.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <p class="label">Private by design</p>
+    <div class="grid grid-3">
+      <div class="panel feature">
+        <h3>Encrypted on your phone</h3>
+        <p>Your entries never leave your device unless you back them up to your own Google Drive.</p>
+      </div>
+      <div class="panel feature">
+        <h3>No ads or tracking</h3>
+        <p>No analytics, nothing sold. Smart features and AI recaps run on your phone.</p>
+      </div>
+      <div class="panel feature">
+        <h3>Account optional</h3>
+        <p>Use it as a guest. Sign in only if you want Pro to follow you to a new phone.</p>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Daily Owl · © 2026 Monark Studio</span>
+    <nav><a href="privacy.html">Privacy Policy</a><a href="delete-account.html">Delete your account</a><a href="mailto:support.dailyowl@gmail.com">Contact</a></nav>
+  </div>
+</footer>
 </body>
 </html>
