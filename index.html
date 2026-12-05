@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monark Studio</title>
+<meta name="description" content="Monark Studio makes calm, crafted apps.">
+<style>
+  :root { --ink:#f1efff; --muted:#a9a4c8; --accent:#c4b5fd; --bg:#0f0d22; --card:#1a1734cc; --line:#2e2a4f; }
+  @media (prefers-color-scheme: light) { :root { --ink:#1b1930; --muted:#5c5878; --accent:#6d28d9; --bg:#f6f3ff; --card:#ffffffcc; --line:#e6e1f7; } }
+  * { box-sizing: border-box; }
+  body { margin:0; min-height:100vh; display:flex; flex-direction:column; background:radial-gradient(circle at 18% 12%, #7c3aed1f, transparent 50%), radial-gradient(circle at 88% 85%, #38bdf81a, transparent 50%), var(--bg); color:var(--ink); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { flex:1; width:100%; max-width:720px; margin:0 auto; padding:96px 24px 40px; }
+  .mark { letter-spacing:.32em; text-transform:uppercase; font-size:.78rem; color:var(--muted); }
+  h1 { font:600 3rem/1.1 Georgia,"Times New Roman",serif; margin:14px 0 10px; }
+  .lead { color:var(--muted); margin:0 0 56px; max-width:460px; }
+  h2 { font-size:.78rem; letter-spacing:.2em; text-transform:uppercase; color:var(--muted); font-weight:600; margin:0 0 14px; }
+  .app { display:flex; gap:18px; align-items:center; padding:18px; border:1px solid var(--line); border-radius:22px; background:var(--card); color:inherit; text-decoration:none; transition:border-color .2s; }
+  .app:hover { border-color:var(--accent); }
+  .app img { width:64px; height:64px; border-radius:16px; }
+  .app strong { display:block; font-size:1.1rem; }
+  .app span { color:var(--muted); font-size:.95rem; }
+  footer { text-align:center; color:var(--muted); font-size:.88rem; padding:32px 24px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark">Monark Studio</div>
+  <h1>Calm, crafted apps.</h1>
+  <p class="lead">Small, private and carefully made. No ads, no tracking: just tools that quietly help.</p>
+  <h2>Apps</h2>
+  <a class="app" href="dailyowl/">
+    <img src="dailyowl/icon.png" alt="">
+    <div><strong>Daily Owl</strong><span>Journal, habits, tasks and mood in one calm space. Android.</span></div>
+  </a>
+</main>
+<footer>© 2026 Monark Studio · <a href="mailto:support.dailyowl@gmail.com">Contact</a></footer>
+</body>
+</html>
